@@ -1,0 +1,29 @@
+# Binaries
+pokedexcli
+*.exe
+*.out
+*.test
+
+# Go build and test artifacts
+bin/
+dist/
+build/
+coverage.out
+*.coverprofile
+
+# Logs
+*.log
+repl.log
+
+# Environment files
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local agent/tooling state
+.agents/
+.codex/
